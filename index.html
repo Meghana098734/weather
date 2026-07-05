@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="card">
+        <h2>🌤 Weather</h2>
+
+        <div class="search">
+            <input type="text" id="city" placeholder="Search city">
+            <button onclick="getWeather()">🔍</button>
+            <button onclick="getLocationWeather()">📍</button>
+        </div>
+
+        <div id="loading">Loading...</div>
+        <div id="result"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
